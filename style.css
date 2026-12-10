@@ -1,0 +1,30 @@
+
+body {
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+}
+
+.profile-card {
+    background-color: white;
+    width: 80%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border: 1px solid #dddddd;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+.intro {
+    color: #555555;
+    font-size: 18px;
+}
+
+.career {
+    color: green;
+    font-size: 18px;
+}
