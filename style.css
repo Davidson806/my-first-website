@@ -1,69 +1,134 @@
 
+/* GENERAL PAGE STYLE */
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
-    background-color: #f1f5f9;
+    background-color: #f4f7fc;
+    color: #263247;
     font-family: Arial, sans-serif;
-    margin: 0;
-    color: #1e293b;
+    line-height: 1.7;
 }
 
+/* NAVIGATION */
 header {
-    background-color: #101827;
-    padding: 20px;
-    color: white;
+    background-color: #101c35;
+    padding: 20px 7%;
 }
 
 nav h2 {
-    margin: 0 0 15px;
+    color: white;
+    margin-bottom: 10px;
 }
 
 nav ul {
     list-style: none;
-    padding: 0;
     display: flex;
-    gap: 20px;
     flex-wrap: wrap;
+    gap: 22px;
 }
 
 nav a {
-    color: white;
+    color: #dce7ff;
     text-decoration: none;
+    font-weight: bold;
 }
 
+nav a:hover {
+    color: #63a4ff;
+}
+
+/* HERO SECTION */
 .hero {
-    background-color: #101827;
+    background: linear-gradient(135deg, #101c35, #244d83);
     color: white;
-    padding: 60px 25px;
+    padding: 85px 7%;
 }
 
 .hero h1 {
-    color: #93c5fd;
-    font-size: 36px;
+    font-size: 38px;
+    margin: 12px 0;
 }
 
-.hero h3 {
-    color: #cbd5e1;
+.greeting {
+    color: #8dbbff;
+    font-weight: bold;
+    letter-spacing: 2px;
 }
 
-section {
-    padding: 30px 25px;
-    line-height: 1.7;
+.career {
+    color: #b9d5ff;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+/* GENERAL SECTIONS */
+section:not(.hero) {
+    padding: 55px 7%;
 }
 
 section h2 {
-    color: #1d4ed8;
+    color: #14284b;
+    margin-bottom: 18px;
+    font-size: 27px;
 }
 
+section p {
+    max-width: 750px;
+}
+
+/* LINKS */
 a {
-    color: #2563eb;
+    color: #1769c2;
 }
 
-footer {
-    background-color: #101827;
+.hero a {
+    display: inline-block;
+    background-color: #4d91ed;
     color: white;
-    padding: 20px;
+    padding: 11px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* PROJECTS */
+#projects h3 {
+    color: #244d83;
+    margin: 20px 0 8px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #101c35;
+    color: white;
     text-align: center;
+    padding: 25px 7%;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+    .hero {
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    section:not(.hero) {
+        padding: 40px 7%;
+    }
 }
