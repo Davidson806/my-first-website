@@ -110,7 +110,7 @@ nav a:hover {
     font-size: 16px;
 }
 
-.hero a {
+.hero a:not(.secondary-button) {
     display: inline-block;
     margin: 25px 12px 0 0;
     padding: 13px 23px;
@@ -121,8 +121,7 @@ nav a:hover {
     text-decoration: none;
     transition: 0.3s;
 }
-
-.hero a:hover {
+.hero a:not(.secondary-button):hover {
     background: white;
     transform: translateY(-3px);
 }
