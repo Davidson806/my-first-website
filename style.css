@@ -311,3 +311,22 @@ footer {
         font-size: 14px;
     }
 }
+/* ===== SECONDARY HERO BUTTON ===== */
+.secondary-button {
+    display: inline-block;
+    margin: 25px 12px 0 0;
+    padding: 13px 23px;
+    border-radius: 8px;
+    border: 1px solid var(--accent);
+    background: transparent;
+    color: var(--accent-bright);
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.secondary-button:hover {
+    background: var(--accent);
+    color: #071326;
+    transform: translateY(-3px);
+}
