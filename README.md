@@ -9,7 +9,7 @@ The website showcases my professional background, skills, work experience, certi
 
 Live Website
 
-Visit my portfolio: https://davidson806.github.io/
+Visit my portfolio: https://davidson806.github.io/my-first-website/
 
 Built With
 
