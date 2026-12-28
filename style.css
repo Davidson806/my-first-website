@@ -419,4 +419,22 @@ footer {
     }
 }
 
+/* Mobile content readability */
+@media (max-width: 600px) {
+    section:not(.hero) {
+        padding: 60px 7%;
+    }
+
+    section h2 {
+        font-size: 25px;
+        margin-bottom: 18px;
+    }
+
+    section p {
+        font-size: 14px;
+        line-height: 1.85;
+        margin-bottom: 14px;
+    }
+}
+
     
