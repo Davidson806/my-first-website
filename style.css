@@ -374,3 +374,49 @@ footer {
         font-size: 15px;
     }
 }
+
+/* Improved mobile hero section */
+@media (max-width: 600px) {
+    .hero {
+        padding: 75px 7%;
+        min-height: auto;
+        align-items: flex-start;
+    }
+
+    .greeting {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .hero h1 {
+        font-size: clamp(36px, 10vw, 46px);
+        line-height: 1.12;
+        letter-spacing: -1.5px;
+        margin-bottom: 16px;
+    }
+
+    .career {
+        font-size: 17px;
+        line-height: 1.5;
+        margin-bottom: 16px;
+    }
+
+    .hero > p:not(.greeting) {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .hero-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 12px;
+    }
+
+    .hero-buttons a {
+        margin: 0;
+        text-align: center;
+    }
+}
+
+    
