@@ -437,4 +437,36 @@ footer {
     }
 }
 
+/* Improved mobile project and experience cards */
+@media (max-width: 600px) {
+    .project-card,
+    .experience-card {
+        padding: 21px 18px;
+        margin: 16px 0;
+        border-radius: 12px;
+    }
+
+    .project-card h3,
+    .experience-card h3 {
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+    .project-card p,
+    .experience-card p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .project-tags {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    .project-card:hover,
+    .experience-card:hover {
+        transform: none;
+    }
+}
+
     
