@@ -470,6 +470,25 @@ Coordinate with internal teams and suppliers to address procurement requirements
 
 </footer>
 
+<script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector("#nav-links");
+
+    menuToggle.addEventListener("click", () => {
+        const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+
+        menuToggle.setAttribute("aria-expanded", !isExpanded);
+        navLinks.classList.toggle("show");
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            navLinks.classList.remove("show");
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+</script>
+
 </body>
 </html>
 
