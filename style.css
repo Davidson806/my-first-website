@@ -469,4 +469,23 @@ footer {
     }
 }
 
+/* Mobile contact section improvements */
+@media (max-width: 600px) {
+    #contact {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    #contact a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        padding: 12px 18px;
+        margin: 8px 6px 8px 0;
+        font-size: 14px;
+        text-align: center;
+    }
+}
+
     
